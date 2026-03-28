@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "8DEiJwCQvped8FpP9Eg01oz+43ezbOrhC8aSqc2aOUM=",
+  "Source": "CSharpTodoApi",
+  "BasePath": "_content/CSharpTodoApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

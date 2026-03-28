@@ -1,0 +1,6 @@
+@CSharpTodoApi_HostAddress = http://localhost:5154
+
+GET {{CSharpTodoApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
